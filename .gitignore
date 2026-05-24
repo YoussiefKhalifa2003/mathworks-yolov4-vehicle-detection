@@ -1,0 +1,57 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Model weights (download separately — see README)
+*.weights
+*.conv.137
+!darknet-master/cfg/*.weights
+
+# Duplicate paper copy at repo root (canonical copy lives in docs/)
+MATHWORKS_YOLOv4 Vehicle Object Detection.pdf
+
+# Compiled Darknet binaries (rebuild from source)
+darknet-master/darknet
+darknet-master/darknet.exe
+darknet-master/darknet.dll
+darknet-master/darknet.lib
+darknet-master/uselib.exe
+darknet-master/kmeansiou.exe
+darknet-master/*.dll
+
+# Build artifacts
+darknet-master/build/
+darknet-master/build_*/
+darknet-master/x64/
+darknet-master/Release/
+darknet-master/Debug/
+darknet-master/obj/
+darknet-master/*.dir/
+darknet-master/*.vcxproj.user
+darknet-master/install_manifest.txt
+darknet-master/build.log
+
+# Logs and temp files
+*.log
+bad.list
+folder_structure.txt
+paper_text.txt
+
+# Large generated outputs (optional — remove if you want these in the repo)
+output_images/
+test_results/

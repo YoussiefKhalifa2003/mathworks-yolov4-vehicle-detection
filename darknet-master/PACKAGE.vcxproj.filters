@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\moham\Desktop\darknet-master\CMakeFiles\5891df90aa93e96bf1b160bce274503a\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6C3D693A-6BA3-32A7-9E09-4942D808B15A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
