@@ -41,10 +41,9 @@ Single-class detection — true negatives are not applicable.
 Training and validation loss both decreased steadily through training, indicating effective learning without overfitting. A detection video was generated from all 295 source images at **10 FPS**, demonstrating real-time inference across varied lighting and vehicle positions. The primary failure mode is **distant or very small vehicles**.
 
 <p align="center">
-  <img src="annotated_images/annotated_1.jpg" alt="Detection output with bounding boxes" width="48%">
-  <img src="raw_images/image_00001.jpg" alt="Raw input frame" width="48%">
+  <img src="annotated_images/annotated_7.jpg" alt="YOLOv4 vehicle detection output" width="70%">
 </p>
-<p align="center"><em>Detection output (left) and corresponding raw input (right)</em></p>
+<p align="center"><em>Sample detection output — vehicles identified in a two-lane road scene</em></p>
 
 **Demo video:** [`vehicle_predictions.mov`](vehicle_predictions.mov)
 
@@ -348,13 +347,14 @@ The fine-tuned model performs well in standard and challenging environments — 
 
 ```bibtex
 @inproceedings{abumustafa2025yolov4,
-  title     = {YOLOv4 Vehicle Object Detection},
-  author    = {Abu Mustafa, Mohammed and Khalifa, Yousef and Abo Kalam, Majd
+  title     = {{YOLOv4} Vehicle Object Detection},
+  author    = {{Abu Mustafa}, Mohammed and Khalifa, Yousef and {Abo Kalam}, Majd
                and Mezawi, Charbel and Abueida, Anwar and Hijazi, Zahra
                and Mounsef, Jinane},
-  institution = {Rochester Institute of Technology},
+  booktitle = {IEEE Conference Proceedings},
   year      = {2025},
-  note      = {MathWorks-sponsored capstone project}
+  address   = {Rochester, NY},
+  note      = {MathWorks-sponsored capstone project, Rochester Institute of Technology}
 }
 ```
 
